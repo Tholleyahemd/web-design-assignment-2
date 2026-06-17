@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriVoice SL | Empowering Sierra Leone Farmers</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">AgriVoice SL</div>
+        <div class="menu" id="menu">
+            <a href="#">Home</a>
+            <a href="#">Market Prices</a>
+            <a href="#">Weather</a>
+            <a href="#">Learn</a>
+            <a href="#">About</a>
+        </div>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <!-- Hero Section with Rice Farm Background -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Real-Time Information.<br>Real Farmer Success.</h1>
+            <p>Live Market Prices • Weather Forecasts • Expert Advice<br>in English & Krio for Sierra Leone Farmers</p>
+            <div class="cta-buttons">
+                <button class="cta primary">Join Free Today</button>
+                <button class="cta secondary">Watch Video</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2>Powerful Tools for Farmers</h2>
+        <div class="feature-grid">
+            <div class="card">
+                <i class="fas fa-chart-line fa-3x"></i>
+                <h3>Live Market Prices</h3>
+                <p>Get daily prices from Freetown, Bo, Kenema, Makeni and other markets.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-cloud-sun-rain fa-3x"></i>
+                <h3>Weather & Climate Alerts</h3>
+                <p>Accurate forecasts and early warnings for your district.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-user-graduate fa-3x"></i>
+                <h3>Expert Voice Tips</h3>
+                <p>Short farming lessons and advice in Krio and English.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AgriVoice SL – A Digital Public Good for Sierra Leone 🇸🇱</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('menu').classList.toggle('show');
+        }
+    </script>
+</body>
+</html>
